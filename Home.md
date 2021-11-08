@@ -1,7 +1,7 @@
 # Welcome to the Font modules wiki!
 
-### Q: How to install modules?
-### A: flash in magisk manager, just like 
+#### Q: How to install modules?
+A: flash in magisk manager, just like 
     any other module.
 
 Q: Does this modules support recovery flashing?
