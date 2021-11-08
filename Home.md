@@ -1,7 +1,8 @@
-Welcome to the Font-modules wiki!
+# Welcome to the Font modules wiki!
 
-Q: How to install modules?
-A: flash in magisk manager, just like any other module.
+### Q: How to install modules?
+### A: flash in magisk manager, just like 
+    any other module.
 
 Q: Does this modules support recovery flashing?
 A: By using recovery extension you can flash module in recovery.
